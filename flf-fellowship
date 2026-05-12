@@ -1,0 +1,461 @@
+“AI-Driven Smart Financial Systems: Integrated Framework for
+Cyber-Financial Resilience in Urban Infrastructure”
+
+Summary
+This research addresses a critical gap in smart cities literature: the integration of financial system resilience with cyber-physical infrastructure security. While existing frameworks (Albino et al., 2015; European Commission, 2023) outline performance measures and digital infrastructure implementation, they lack quantitative approaches to financial-cyber system integration. This proposal leverages machine learning and econometric modeling to develop a resilience assessment framework that bridges urban financial systems with digital infrastructure protection.
+1. Background & Motivation
+1.1 Smart Cities Framework
+According to Albino et al. (2015), smart cities are characterized by "the adoption of ICT-based solutions to manage city operations and citizen services across physical, digital, and social domains." The European Commission (2023) further emphasizes that smart city frameworks require integration of energy, mobility, water, and telecommunications infrastructure with governance systems. 
+However, financial infrastructure remains largely disconnected from these integrated frameworks:
+Most smart city implementations treat financial systems as peripheral to operations.
+Cybersecurity is typically added post-hoc rather than embedded in architecture.
+Urban financial resilience lacks quantifiable metrics.
+Inter-system dependencies (energy grid, payment systems, supply chains) are not modeled.
+ Therefore, our research problem is :A single point of failure in payment systems cascades across entire city operations, as demonstrated during the following:
+2023 London banking outages (disrupted TfL transport payments).
+2022 Hurricane Ian (payment system failures in Florida municipalities).
+ 2021 Colonial Pipeline ransomware (financial supply chain paralysis).
+
+ 1.3 Research Opportunity
+CASA (2023) identifies that "urban digital infrastructure requires holistic assessment of interdependencies." This research fills this gap by proposing a financial-cyber resilience framework that:
+1. Quantifies urban financial system vulnerabilities using machine learning.
+2. Integrates cyber-physical risk modeling into urban planning.
+3. Develops predictive resilience metrics for decision-making.
+4. Provides implementation pathways for the international smart-city governance frameworks
+2. Research Objectives
+A. Primary Objectives
+1. Develop a multi-layered financial resilience assessment model for smart cities using machine learning and time series analysis.
+2. Integrate cyber-physical risk factors into urban financial infrastructure planning, creating quantifiable resilience indicators aligned with the European Commission (2023) framework guidelines.
+3. Create a predictive analytics system
+for detecting systemic financial vulnerabilities before they cascade across urban services.
+
+B. Secondary Objectives
+1. Map financial system dependencies within smart city architecture.
+2. Benchmark resilience across 5 smart cities around OECD smart-city standards.
+3. Design policy recommendations for city planners and financial regulators.
+4. Theoretical Framework.
+3.1 Financial-Cyber Systems Integration
+The research extends Albino et al.'s (2015) multi-dimensional smart cities approach by adding a financial resilience dimension. 
+A. Smart City Dimensions Framework: (Albino et al., 2015):                       
+1. Technology Infrastructure (ICT)
+2. Human Capital 
+3. Social Capital
+4. Environmental Capital
+5. Governance & Policy    
+B. Enhanced Framework (This Research):
+Smart City Dimensions and Financial Resilience:
+1.	Technology Infrastructure (ICT + Financial).
+2.	Cyber-Physical Risk Modeling.
+3.	Financial System 
+4.	Interdependencies
+5.	Quantitative Resilience Metrics
+6.	Adaptive Financial Governance
+ 
+3.2 Key Theoretical Pillars
+A. Network Resilience Theory
+Following complexity science principles, urban financial systems are modeled as interdependent networks where:
+Nodes = Payment systems, banks, utilities, supply chains.
+Edges = Transaction flows, settlement dependencies.
+Shocks = Cyber-attacks, system outages, external disruptions.
+Metric: Node criticality and network fragmentation probability (using graph theory + machine learning).
+
+B. Econometric Risk Modeling
+Extending classical banking risk models to urban contexts:
+-Exchange rate & liquidity risk (existing expertise), Digital currency & payment flow volatility.
+-Systemic risk measurement, Urban financial contagion modeling.
+-Time series forecasting, Predictive urban financial stress testing.
+
+C. Cyber-Physical System Security
+Integrating cybersecurity architecture with financial resilience:
+-CIA Triad (Confidentiality, Integrity, Availability) adapted to urban financial operations.
+-Threat modeling for interconnected infrastructure
+- Recovery time objectives (RTO) and Recovery point objectives (RPO) for critical financial services.
+
+4. Methodology
+4.1 Research Design: Mixed-Methods Quantitative Framework
+Phase 1: 
+Architecture Mapping by using Network analysis, stakeholder interviews, and data collection will result in Urban financial system dependency maps.
+Phase 2: 
+Risk Quantification using Machine learning (anomaly detection, neural networks) and time-series analysis will lead to Resilience scoring models.
+Phase 3: 
+Scenario Testing utilizing Econometric stress testing, fuzzy logic modeling, and Monte Carlo simulations will make the Resilience simulation results.
+Phase 4: 
+Policy Integration utilizing Comparative analysis, ISO smart-city standards alignment, recommendations, and results will be the Implementation guidelines aligned with the European Commission (2023). 
+4.2 Machine Learning Applications
+A. In order to detect anomalies in Financial Flows, we will use: 
+-Algorithm: Isolation Forests, Autoencoders.
+- Input Data: Payment transaction patterns, energy grid demand, supply chain timing.
+- Output: Anomaly probability scores; early warning signals for system stress.
+
+B. Financial-Cyber Risk Correlation
+- Algorithm: Fuzzy Logic Systems (extending prior research expertise).
+- Inputs:
+ - Cyber threat indicators (network packets, intrusion attempts).
+ - Financial indicators (transaction volume, volatility, settlement delays).
+- Output: Integrated risk scores for decision-making.
+
+C. Time Series Forecasting for Urban Financial Stress
+- Algorithm: LSTM (Long Short-Term Memory) networks, ARIMA variants
+- Application: Predict:
+- Payment system congestion during peak hours.
+- Financial disruption cascades after cyber-attacks.
+- Service outage recovery timelines.
+
+D. Systemic Risk Modeling
+- Approach: Network-based contagion models
+- Metric:  Probability of financial system-wide failures under various shock scenarios.
+
+4.3 Quantitative Resilience Metrics
+Addressing the identified gap ("No quantitative resilience metrics"), this research defines:
+System Fragility Index (SFI): Network degree centrality × vulnerability score indicates the likelihood of system breakdown due to a single-node failure.
+Recovery Velocity (RV): Service restoration time - total outage time indicates the speed of return to normal operations.
+Financial Contagion Risk (FCR): Σ(interdependency weights × breach probabilities) quantifies the likelihood of cascading failures across payment systems. 
+Adaptive Capacity Index (ACI): (Redundancy + Backup systems + ML monitoring) / Total system nodes indicates the system's ability to absorb and adapt to shocks. 
+Cyber-Financial Resilience Score (CFRS): (1 - SFI) × RV × (1 - FCR) × ACI; the result will be the composite resilience indicator (0-100). 
+
+4.4 Data Integration
+4.4.1. Data Sources:
+- Urban financial transaction datasets (anonymized, privacy-preserving).
+- Cyber threat intelligence feeds (MITRE ATT&CK framework).
+- Energy grid and utility data (via smart meter integration).
+- IoT sensor networks (traffic, building systems).
+- Municipal governance records
+- Remote sensing data for infrastructure monitoring (connecting to prior geospatial expertise).
+
+4.4.2. Tools & Software:
+- Python (scikit-learn, TensorFlow for ML models).
+- R/E-Views (econometric modeling).
+- SPSS (statistical analysis).
+- GEE (Google Earth Engine) for infrastructure monitoring.
+- Network analysis tools (Gephi, Network X).
+
+5. Research Gap Analysis & Innovation
+5.1 Existing Literature Gaps (Identified)
+This research is theoretically grounded in infrastructure resilience theory, complex adaptive systems theory, network governance, and digital infrastructure governance. Smart-city financial infrastructures are conceptualized as interconnected socio-technical systems characterized by nonlinear interdependencies, systemic vulnerabilities, and dynamic adaptation under conditions of uncertainty (Kitchin, 2014). Drawing on resilience theory, the project examines how urban financial systems can anticipate, absorb, recover from, and adapt to cyber-financial disruptions (van Dijck et al., 2018). Complex adaptive systems theory provides the foundation for modelling cascading failures and emergent systemic risks across interconnected infrastructures, while network governance theory supports analysis of coordination among municipalities, financial institutions, utilities, and cybersecurity agencies (Coyle & Manley, 2022). The project further engages with digital infrastructure governance literature to examine how AI-enabled urban financial systems can be governed securely, ethically, and resiliently within smart-city environments.
+Moreover, Limited financial system integration in smart city frameworks, Albino et al. (2015); European Commission (2023), proposes an integrated financial-cyber architecture. Security is treated as an afterthought, not core architecture. CASA (2023). Embeds security and resilience as a foundational design layer. No quantitative resilience metrics for urban financial systems. General smart cities literature develops CFRS and related quantitative metrics.  Predictive modeling for urban financial disruptions is missing from current frameworks. Applies ML/AI forecasting to urban financial stress. Disconnection between cyber-physical risk and urban planning. Most frameworks separate these domains. Creates a unified decision framework.
+
+5.2 Innovation of This Research
+1. First integrated Financial-Cyber Resilience Framework for smart cities aligned with European Commission guidelines. Quantifiable resilience metrics enabling evidence-based policy decisions. Machine learning-driven early warning systems for financial infrastructure threats. Practical implementation pathway bridging research and municipal governance. Interdisciplinary integration of econometrics, cybersecurity, network science, and urban planning.
+
+6. Alignment with Key References
+6.1 Albino et al. (2015): "Smart Cities: Definitions, Dimensions, Performance Measures"
+Connection: This foundational work defines smart cities as multi-dimensional systems requiring integrated performance assessment.
+Our Enhancement:
+- Extends the five dimensions (technology, human capital, social capital, environmental, governance) with a sixth dimension: Financial Resilience
+- Builds on their performance measurement framework by adding cyber-financial indicators to standardized metrics.
+Quote Application: "Smart Cities are characterized by ICT infrastructure and governance systems... [Our addition:] ...integrated with resilient financial infrastructure capable of withstanding and recovering from systemic shocks."
+
+6.2 CASA (2023): "Urban Digital Infrastructure: State of Art."
+Connection: CASA emphasizes a holistic assessment of interdependencies among urban digital infrastructure.
+Our Enhancement:
+- Operationalizes CASA's call for "holistic assessment" by providing quantitative modeling approaches.
+- Specifically addresses financial systems as a critical digital infrastructure component.
+- Develops interdependency mapping and resilience scoring aligned with CASA recommendations.
+Application: Creates practical tools for CASA's theoretical framework on infrastructure interconnectedness.
+
+6.3 European Commission (2023): "Smart City Framework for EU Implementation."
+Connection: The EU framework provides policy guidelines for smart city development across member states.
+Our Contribution:
+- Develops quantitative assessment tools for smart cities around the world to evaluate financial resilience compliance.
+- Creates standardized metrics enabling cross-European benchmarking.
+- Provides implementation pathway for financial system resilience as a core World smart city objective.
+
+7. Research Impact & Applications
+7.1 Academic Impact
+-New theoretical framework for understanding urban financial system vulnerabilities.
+-Methodological innovation in applying machine learning to systemic financial risk.
+-Interdisciplinary contribution bridging finance, cybersecurity, and urban science
+-Publication opportunities: Journal of Urban Technology, Smart Cities, Urban Studies, Journal of Financial Stability.
+
+7.2 Practical Applications
+A. For City Planners & Municipalities
+- Digital Infrastructure Resilience Audits: CFRS scoring for municipal financial systems.
+- Risk-Informed Planning: Incorporate financial resilience into urban development strategies.
+- Disaster Preparedness: Scenario testing and recovery planning for financial systems.
+
+B. For Financial Regulators
+- Systemic Risk Monitoring: Real-time assessment of urban financial interconnections. 
+- Policy Development: Evidence-based guidelines for fintech and digital payment regulation in cities.
+- Crisis Management: Early warning systems for financial disruptions.
+
+C. For Utilities & Infrastructure Operators
+- Interdependency Mapping: Understand payment system dependencies on their operations.
+- Business Continuity Planning: Optimize recovery strategies using ML-driven scenarios.
+- Cyber-Resilience: Integrated security strategies addressing financial and operational risks.
+
+D. For Fintech & Private Sector
+- Market Intelligence: Understanding urban financial vulnerabilities creates business opportunities.
+- Service Innovation: Developing redundant/backup financial services for critical times.
+- Risk Management: Stress-testing payment systems using our modeling framework
+
+7.3 Policy Recommendations
+1.Integrate financial resilience into international smart-city governance frameworks.
+2. Develop standardized CFRS metrics for the European member state benchmarking.
+3. Mandate cyber-financial risk assessments in urban planning processes.
+4. Establish cross-sector coordination (municipalities, banks, utilities, cybersecurity agencies).
+5. Invest in ML-based monitoring infrastructure for early warning systems.
+
+8. Expected Outcomes & Deliverables
+8.1 Research Outputs
+- 5-10peer-reviewed publications in top-tier journals
+- Policy report for the European Commission aligned with the Smart City Framework.
+- Technical toolkit (open-source ML models, data templates).
+- Case study assessments of 5 Smart cities around the world.
+- Implementation guidelines for municipalities.
+
+8.2 Metrics of Success
+- CFRS framework adoption by 5+ world municipalities within 3 years.
+- Integration of financial resilience metrics into national smart city strategies.
+- Academic citations and recognition in urban planning and finance literature.
+- Policy impact through the international smart-city governance frameworks revisions.
+
+9. Researcher Qualification & Fit
+This research proposal aligns with the applicant's demonstrated expertise:
+Relevant Background
+- Financial Risk Modeling: 10+ years in exchange rate risk, banking systems analysis.
+- Machine Learning Applications: Neural networks, fuzzy logic, time series analysis in financial contexts.
+- Quantitative Methods: Advanced econometrics (E-Views, R, Python), statistical modeling.
+- Interdisciplinary Integration: Prior work connecting finance with remote sensing, climate, and agricultural data.
+- International Research Network: Proven collaboration across Europe-Asia-America-Australia research communities.
+Publications: 648+ citations demonstrating research impact and international recognition.
+Value-Add: to Smart Cities Research.
+- Brings:  financial systems expertise to urban infrastructure community.
+- Contributes: quantitative rigor through econometric and ML approaches.
+- Provides:  practical security integration through cyber-financial modeling.
+- Enables: World policy impact through framework-aligned recommendations.
+
+9. The relevance of the research (FLF, UCL, Francesca Medda) 
+9.1. This research proposal aligns with the FLF strategic plan Priority 
+9.1.1. FLF strategic plan Priority 1: Emerging Technologies & Innovation 
+A. FLF offers opportunities for improving research in AI and ML in urban infrastructure research. This research will integrate AI/ML into urban infrastructure problems. 
+B. FLF encourages the development of novel FinTech applications in smart cities. This research will create novel FinTech applications in smart cities. 
+C. FLF funds research leveraging first-mover advantages in resilience. This research will examine first-mover advantages in cyber-financial resilience within smart city infrastructure. 
+9.1.2. FLF strategic plan Priority 2: Cross-Sector Impact 
+A. FLF assists projects that combine urban governance, Finance, and technology. This research will bring together researchers from across academic departments to collaborate on addressing real problems in urban governance, finance, and technology. 
+B. FLF aims to support researchers who suggest ideas for ensuring public service continuity and supporting economic resilience. This research will examine issues related to public service continuity and economic resilience and propose effective tools to address them. 
+C. FLF considers an important aspect for collaboration between multi-stakeholders. This research will focus on multi-stakeholder collaboration. 
+9.1.3. FLF strategic plan Priority 3: Grand Challenges 
+A. FLF tackles challenges related to urban security and resilience and gives projects that examine these problems. This project will study and support urban cyber-financial security and resilience, and will introduce ways to face them. 
+B. FLF finances works that look forward to exploring processes that challenge the safety of digital transformation. This project will recommend key safety points to accelerate digital transformation for policymakers.
+ C. FLF invests in the scientific projects that suggest procedures to solve problems that slow down financial system stability in the digital era. This project will identify solutions and recommendations to help governments and policymakers support financial system stability in the digital era with new rules. 
+9.1.4. FLF Strategic Plan Priority 4: Career Development 
+A. FLF encourages transition to independent research leadership. This project will introduce independent research leadership. 
+B. FLF gives priority to the scientific team that has the interdisciplinary team-building capability. This project has interdisciplinary team-building capability. 
+C. FLF supports scientific collaboration and configuring an international collaboration network. This project will engage researchers around the world to form a strong international network of collaboration. 
+
+9.2. This research proposal aligns with the UCL Strategy Plan of the Research 2019-2025 
+A. UCL's priority is to encourage the building of Sustainable Cities, to advance Urban resilience through technology research tools, and to address and integrate financial-cyber resilience, which is one of the main purposes of this project. 
+B.UCL shows significant interest in data science and AI research topics that use advanced analytics for social benefit to enhance AI for infrastructure protection. 
+C. One of the UCL strategic aims is to address grand challenges and focus on complex urban problems, aiming at creating Financial-cyber convergence, which is the critical problem this project is targeting to mitigate. 
+D. UCL supports Interdisciplinary Research, gives attention to cross-faculty collaboration, especially in finance, engineering, and urban Science. 
+9.3. The research Alignment with Professor Medda's Research Agenda 
+A. Professor Francesca Medda has significant experience in infrastructure finance and risk management. She has contributed to the literature with an article titled "Financial Resilience in Urban Systems." This research appears to be an extension of Prof. Medda's work by adding cyber-financial dimensions to her infrastructure risk framework. 
+B. Professor Francesca Medda is interested in urban analytics and spatial economics, and she published a paper titled "Smart city data infrastructure." This project will study the threats and risks of digital infrastructures in smart cities and how to address them. 
+C. Professor Francesca Medda used innovation in financial technologies and wrote FinTech integration approaches. This research will align with Prof. Dr. Medda's interests, leveraging her expertise in AI and ML innovation and advanced technology, and will examine this topic in depth, focusing on detecting cyber-financial system risks and assessing urban resilience and cyber protection of infrastructure.
+References
+Albino, V., Berardi, U., & Dangelico, R. M. (2015). "Smart Cities: Definitions, Dimensions, Performance Measures." *Journal of Urban Technology*, 22(1), 3-21.
+CASA - Center for Advanced Spatial Analysis (2023). "Urban Digital Infrastructure: State of the Art." University College London Publication. Retrieved from UCL Research Publications.
+European Commission (2023). "Smart City Framework for EU Implementation." Directorate-General for Regional and Urban Policy.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Curriculum Vitae
+Fatma Taha Abd El Fattah Mansour 
+Academic Researcher Economic Finance & AI/ML Specialist
+
+Contact Information
+Email: mansourft1987@gmail.com
+Google Scholar:  https://scholar.google.com/citations?hl=en&user=zLtn3W0AAAAJ
+Nationality: Egyptian
+Location: International (Turkey-based, Asia-Europe Network)
+Date of Birth: 1 August 1987
+
+Executive Summary 
+Researcher in economics, finance, financial risk management, economic digital infrastructure, FinTech, and artificial intelligence with expertise in applying machine learning and advanced quantitative methods to financial systems and urban resilience challenges. My research integrates AI-driven analytics, econometric modelling, cybersecurity-informed risk assessment, and digital financial infrastructure to address emerging systemic vulnerabilities in smart-city environments. 
+I have developed an interdisciplinary research profile combining financial risk modelling, neural network forecasting, digital financial inclusion, and infrastructure resilience, supported by international collaborations across Türkiye, Japan, Asia, and Europe. My publication record includes 648+ citations and contributions to interdisciplinary research connecting finance, machine learning, data science, and digital infrastructure systems. 
+My long-term research agenda focuses on developing AI-driven cyber-financial resilience frameworks for economic digital infrastructure in smart cities. Through integrating machine learning, predictive analytics, network resilience modelling, and financial cybersecurity, my work aims to support secure, adaptive, and resilient urban systems capable of withstanding complex digital and financial disruptions.
+
+ Current Status
+PhD in Economics (Awarded - Excellent)  
+Faculty of Economics and Administration, Siirt University, Turkey
+
+Education & Qualifications
+ Doctoral Level
+PhD in Economics  (Excellent)  
+Faculty of Economics and Administrative Sciences, Siirt University, Turkey  
+- Research Focus: Digital Financial Inclusion, Digital Financial infrastructure, Digital Payment, financial risk, exchange rates, machine learning applications
+- Dissertation Impact: 648 citations, h-index 6
+
+-Master's Level
+-Master of Business Administration (MBA) (Excellent)  
+-Faculty of Economics and Administrative Sciences, Cukurova University, Turkey (2017)  
+-Scholarship: Near East University Master's Award (75% funding) 
+
+-Undergraduate Level
+-Diploma in Business Administration (Excellent – Non-Thesis)  
+-Faculty of Commerce, Kafrelsheikh University, Egypt (2014)
+
+-Bachelor of Science in Accounting
+-Faculty of Commerce, Kafrelsheikh University, Egypt (2008)
+
+-Research Profile & Expertise
+-Primary Research Focus
+-Digital Financial Inclusion, Economic digital infrastructure, Digital payment systems, Banking networks, FinTech platforms, Blockchain financial systems. 
+-Financial Risk Management: Exchange rate risk in Islamic and conventional banking systems
+-Machine Learning & AI: Neural networks, fuzzy logic, time series analysis for financial prediction.
+-Quantitative Finance: Econometric modeling, financial systems integration.
+-Data-Driven Analysis: Remote sensing integration with financial/agricultural data.
+
+-Key Competencies
+- Machine Learning & AI Applications in Finance
+- Quantitative Finance & Econometrics
+- Risk Management & Financial Modeling
+- Time Series Analysis & Forecasting
+- Remote Sensing & Geospatial Data Integration
+- Comparative Banking Systems Analysis (Islamic vs. Conventional)
+
+Technical Tools & Software
+-Statistical Analysis: SPSS, E-Views, R/Python
+-Machine Learning:  Neural Networks, Fuzzy Logic Systems, Time Series Analysis, Python Language
+-Data Science:  GEE (Google Earth Engine), Remote Sensing Analysis
+Research Methods: Qualitative & Quantitative Design
+
+Research Impact
+ -Citation Metrics
+-Total Citations: 648
+h-index:6
+-Active Publications:10+ peer-reviewed articles
+-Research Network: International collaborations (Turkey, Japan, Europe, Asia)
+
+-Google Scholar Profile
+-https://scholar.google.com/citations?hl=en&user=zLtn3W0AAAAJ
+
+-Selected Publications
+
+-Finance & AI/ML Applications
+1.	Mansour, F.T. & Doğukanlı, H.; Exchange Rate Risk in Participation (Islamic) Banks in Turkey; International Business Management*, Vol. 13(2), pp. 44-48, 2019 (Citations: 4).
+2.	Mansour, F., Yüksel, M.C., & Akay, M.F.; Predicting Exchange Rate by Using Time Series Multilayer Perceptron; Congress Proceedings, 2018. (Citations: 4).       
+3.	Mansour, F.T. & Doğukanlı, H.; Exchange Rate Risk Management in Participation (Islamic) and Conventional Banks in Turkey: A Comparative Stud   International Business Management*, Vol. 13(2), pp. 37-43, 2019. (Citations: 1). 
+
+Co-Authored Research (Machine Learning & Data Science)
+4.	Latif, R.M.A., Arshad, A., He, J., Ur-Rahman, M.H., Mansour, F., El Sabagh, A., et al.; Integrating Machine Learning with Multitemporal Remote Sensing to Quantify Spatial Soil Salinity; The Egyptian Journal of Remote Sensing and Space Sciences*, Vol. 28(3), pp. 573-586, 2025 (Citations: 12).
+5.	Habib-ur-Rahman, M., Ahmad, A., Raza, A., Hasnain, M.U., Alharby, H.F., Mansour, F., et al.; Impact of Climate Change on Agricultural Production: Issues, Challenges, and Opportunities in Asia; Frontiers in Plant Science, Vol. 13, Article 925548, 2022.  (Citations: 549).
+6.	Waleed, M., Mubeen, M., Ahmad, A., Habib-ur-Rahman, M., Amin, A., Farid, H.U., Mansour, F., et al.; Evaluating the Efficiency of Coarser to Finer Resolution Multispectral Satellites in Mapping Paddy Rice Fields Using GEE Implementation; Scientific Reports*, Vol. 12(1), Article 13210, 2022.  (Citations: 75).
+7.	El Sabagh, A.E.L., Islam, M.S., Hossain, A., Iqbal, M.A., Mansour, F., Habib-ur-Rahman, M., et al.  Advances in Input Management for Food and Environmental Security; Input Use Efficiency for Food and Environmental Security*, pp. 157-198, 2022.  (Citations: 9). 
+8.	Kaium, M.A., Ahmed, M.S., Habib-Ur-Rahman, M., Islam, Mansour, F., M.S., Ratry, Y.A., et al.; Modeling Impacts of Climate-Induced Yield Variability and Adaptations on Wheat and Maize in a Sub-Tropical Monsoon Climate Using Fuzzy Logic; Scientific 
+Reports*, Vol. 15(1), Article 25882, 2025.   (Citations: 8). 
+
+Conference Papers 
+1.	Mansour, F., Yüksel, M.C., & Akay, M.F. (2019). Predicting exchange rate by using time series multilayer perceptron. International Mediterranean Science and Engineering Congress (IMSEC), Vol. 3, pp. 1–4. 
+2.	Mansour, F., Kiraci, A., Determination Of Digital Financial Inclusion In The Organization Of Islamic Cooperation Countries, 2nd International Symposium Of Urban And Regional Development Isurdev’24 19 – 21 December 2024.
+
+
+International Experience & Scholarships
+-Academic Scholarships
+- Near East University Master's Scholarship (2017) – 75% funding award for MBA studies.
+- Islamic Culture Center, Japan Scholarship (January 2010 - December 2012).  
+  Role: Interpreter & Professional Trainer
+
+Professional International Experience
+-Ryusei Trading Company, Japan (November 2013 - November 2014)  
+  Role: Interpreter & Marketing Manager
+  Impact: Cross-cultural business development, market analysis
+
+ Research Network Locations
+- Turkey (Primary: Siirt University, Cukurova University)
+- Japan (Professional & Training Experience)
+- Asia-Europe Research Collaborations (active)
+
+-Core Strengths For FlF Fellowship
+1. AI/ML Expertise in Financial Systems
+- Developed neural network models for exchange rate prediction
+- Applied fuzzy logic to financial risk assessment
+- Published research on machine learning in banking systems
+ 
+2. Risk Management & Financial Systems
+- Deep knowledge of Islamic vs. conventional banking operations
+- Exchange rate risk quantification and mitigation
+- Comparative financial systems analysis
+
+3. Quantitative & Data Science Skills
+- Advanced econometric modeling (E-Views, SPSS, R/Python)
+- Time series analysis and forecasting
+- Remote sensing data integration with financial datasets
+
+4. Interdisciplinary Research
+- Connects finance and economic with climate, agriculture, and data science
+- Bridges quantitative modeling with real-world applications
+- Multi-sector collaboration experience
+
+5. International Research Network
+- Active collaborations across Turkey, Asia, Europe
+- Published with international research teams
+- Cross-cultural research coordination experience
+
+Teaching & Research Interests
+-Primary: Quantitative Finance, Econometrics, Machine Learning Applications
+-Secondary: Risk Management, Banking Systems, Financial Modeling
+-Emerging: AI-Driven Financial Resilience, Smart Systems Integration
+
+Statement Of Research Vision
+My long-term objective is to establish an internationally recognized interdisciplinary research hub focused on resilient economic digital infrastructure, AI-driven urban systems, and cyber-financial resilience in smart cities.
+My research investigates how artificial intelligence, machine learning, and advanced quantitative modelling can strengthen financial systems and protect critical urban infrastructure against systemic cyber-financial risks. Working at the intersection of finance, AI, cybersecurity, and urban governance, I aim to develop innovative resilience frameworks that integrate financial cybersecurity with operational and infrastructure resilience.
+Through this research agenda, I seek to support the development of secure, adaptive, equitable, and data-driven smart cities capable of anticipating, withstanding, and recovering from complex digital and financial disruptions. In the long term, my goal is to contribute to international policy frameworks, interdisciplinary scientific collaboration, and the creation of practical AI-enabled resilience systems for future urban economies.
+
+References & Further Information
+Full Publication Record: Google Scholar Profile (648+ citations, h-index 6)
+- Academic Institution:  Faculty of Economics and Administration, Siirt University, Turkey
+- Research Collaborators: International network spanning academia and industry
+
+Detailed 4-Year FLF Fellowship Budget (2027–2031)
+Project Title: AI-Driven Smart Financial Systems: Integrated Framework for Cyber-Financial Resilience in Urban Infrastructure
+Project Start Date: September 2027
+Fellowship Duration: 4 Years
+Sample Smart Cities: London, New York, Berlin, Sydney, Tokyo
+This budget is prepared using realistic 2026–2027 UK academic and research costing assumptions aligned with UKRI Future Leaders Fellowship (FLF) expectations.
+Budget Category	Detailed Description	Year 1 (£)	Year 2 (£)	Year 3 (£)	Year 4 (£)	Total (£)
+PI Salary Contribution 	Project leadership, supervision, dissemination, international collaboration	70000	72000	74000	76000	292000
+Research Associate (1 FTE)	AI modelling, cybersecurity analysis, predictive analytics, blockchain experimentation	45000	47000	49000	51000	192000
+PhD Student Support	PhD stipend, tuition contribution, and research support	22000	23000	24000	25000	94000
+Master Student Support	Master student stipend and research assistantship support	12000	12000	13000	13000	50000
+AWS Academic Research Cloud	AI training environments, data storage, predictive analytics infrastructure	7000	7000	7000	7000	28000
+Microsoft Azure Academic Cloud	Cybersecurity testing and digital twin simulations	4000	4000	4000	4000	16000
+MATLAB & Python Enterprise Libraries	Predictive analytics and machine learning modelling	3000	3000	3000	3000	12000
+NVivo & Tableau Professional	Qualitative analysis and data visualization	2000	2000	2000	2000	8000
+Financial & Urban Data APIs	Real-time smart city and financial datasets	2000	2000	2000	2000	8000
+Splunk Academic Security Platform	Threat monitoring and vulnerability detection	4000	4000	4000	4000	16000
+IBM Security Research Tools	Cyber risk modelling and infrastructure protection simulations	3000	3000	3000	3000	12000
+Hyperledger Blockchain Sandbox	Blockchain experimentation and smart contract testing	2500	2500	2500	2500	10000
+Penetration Testing Tools	Cybersecurity stress testing and vulnerability simulations	2500	2500	2500	2500	10000
+High-Performance AI Workstation	GPU-enabled machine learning workstation	4000	0	0	0	4000
+Research Laptops (2 Units)	Fieldwork, dissemination, and analysis activities	4000	0	0	0	4000
+Secure Storage Server	Encrypted smart city and financial datasets storage	4000	0	0	0	4000
+Equipment Maintenance & Upgrades	Peripheral upgrades, servicing, storage expansion	0	3000	3000	3000	9000
+AI Professional Training	Advanced AI systems and governance training	2000	2000	2000	2000	8000
+Advanced Machine Learning Courses	Deep learning and neural network training	2000	2000	2000	2000	8000
+Predictive Analytics Training	Financial forecasting and predictive modelling	2000	2000	2000	2000	8000
+Cybersecurity Certification Training	Financial cybersecurity and infrastructure protection	2000	2000	2000	2000	8000
+Advanced Blockchain Professional Courses	Smart contracts and decentralized finance systems	2000	2000	2000	2000	8000
+London Fieldwork	Flights, accommodation, local transport, stakeholder meetings	6000	2000	2000	2000	12000
+New York Fieldwork	Flights, workshops, financial infrastructure meetings	8000	3000	3000	3000	17000
+Berlin Fieldwork	Urban infrastructure and smart governance analysis	6000	2000	2000	2000	12000
+Sydney Fieldwork	Policy engagement and infrastructure analysis	9000	3000	3000	3000	18000
+Tokyo Fieldwork	AI-driven infrastructure resilience assessment	9000	3000	3000	3000	18000
+Stakeholder Workshops	Industry engagement and policy workshops	4000	4000	4500	4500	17000
+Conferences & Dissemination	International conferences and publications	4000	4000	4500	4500	17000
+Institutional / Indirect Costs	Administration, governance, ethics, IT support	25000	26000	27000	28000	106000
+
